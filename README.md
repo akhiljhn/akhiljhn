@@ -8,14 +8,15 @@ I work at the intersection of product, growth, and operations. Currently buildin
 
 ## 🛠️ What I'm building
 
-- 🔒 **HypeBuddy** *(stealth)* — Automated work contribution tracker that pulls Slack activity, generates weekly summaries via AI, and builds a searchable work history — so your impact isn't forgotten at review time.
-- **[Reva](https://github.com/akhiljhn/reva)** — AI Assistant for Google review management
+- 🐧 **[PuffinForge](https://puffinforge.com/)** — my product lab building simple software. *Small things, made well.*
+  - **[chirple](https://chirple.puffinforge.com)** — get more Google reviews for your business, requested over WhatsApp after each visit. *(pre-launch)*
 
 ---
 
 ## 📌 Background
 
 - 🏢 Product Manager @ [Keka HR](https://www.keka.com)
+- 🐧 Founder, [PuffinForge](https://puffinforge.com/) — a lab shipping small products
 - 📍 Hyderabad, India
 - 🚀 Built & scaled products across HR Tech, Workspace Marketplaces, and Travel
 - 🌍 Took a product international — achieved PMF in GCC & SEA markets
