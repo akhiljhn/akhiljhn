@@ -1,23 +1,27 @@
 # Hey, I'm Akhil 👋
 
-Product Manager with 7+ years building products — from 0-to-1 through Series D.
+**Product Manager with 8+ years of experience — who also builds and ships his own products end to end.**
 
-I work at the intersection of product, growth, and operations. Currently building at [Keka](https://www.keka.com/). Previously scaled [BetterPlace](https://www.betterplace.co.in/)'s Time & Attendance product to 1.2M+ users and helped achieve PMF in GCC & Southeast Asia.
+By day I build HR tech at [Keka](https://www.keka.com/). On the side I run [PuffinForge](https://puffinforge.com/), a one-person product lab where I take ideas from spec to production myself. Previously scaled [BetterPlace](https://www.betterplace.co.in/)'s Time & Attendance product to 1.2M+ users and achieved PMF in GCC & Southeast Asia.
 
 ---
 
 ## 🛠️ What I'm building
 
-- 🐧 **[PuffinForge](https://puffinforge.com/)** — my product lab building simple software. *Small things, made well.*
-  - **[chirple](https://chirple.puffinforge.com)** — get more Google reviews for your business, requested over WhatsApp after each visit. *(pre-launch)*
+**[PuffinForge](https://puffinforge.com/)** — a lab for small, simple software. *Small things, made well.*
+
+| Product | What it does | Status |
+|---|---|---|
+| [chirple](https://chirple.puffinforge.com) | Google reviews for service businesses, requested over WhatsApp after each visit | Pre-launch |
+
+**How I build:** AI-native workflow with Claude Code → GitHub → Vercel. Every product is fully isolated: its own repos, database, auth and deploys.
 
 ---
 
 ## 📌 Background
 
 - 🏢 Product Manager @ [Keka HR](https://www.keka.com)
-- 🐧 Founder, [PuffinForge](https://puffinforge.com/) — a lab shipping small products
-- 📍 Hyderabad, India
+- 📍 Bangalore, India
 - 🚀 Built & scaled products across HR Tech, Workspace Marketplaces, and Travel
 - 🌍 Took a product international — achieved PMF in GCC & SEA markets
 - 🔧 Comfortable going deep on APIs, integrations, data, and platform architecture
